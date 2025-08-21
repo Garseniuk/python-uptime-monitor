@@ -1,0 +1,12 @@
+# Środowisko wirtualne
+venv/
+
+# Pliki tymczasowe Pythona
+__pycache__/
+*.pyc
+
+# Pliki logów
+*.log
+
+# Pliki systemowe
+.DS_Store
